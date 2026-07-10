@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Hello {{ name }}</h1>
+
+        <h2>{{ result }}</h2>
+        <h3>Total marks: {{ total }}</h3>
+        <h3>Average: {{ average }}</h3>
+        <h2>Performance Chart</h2>
+        <img src="{{chart}}" width="500" height="300">
+        Average:{{"%.2f"|format (average)}}
+        <br></br>
+        <a href="/">Go Back</a>
+
+    </div>
+
+</body>
+
+</html>
